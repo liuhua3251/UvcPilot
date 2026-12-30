@@ -1,0 +1,10 @@
+<resources>
+    <string name="uvcpilot_label">UvcPilot</string>
+    <style name="CameraTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">#0D161A</item>
+        <item name="android:colorAccent">#77E4C1</item>
+        <item name="android:navigationBarColor">#0D161A</item>
+        <item name="android:statusBarColor">#0D161A</item>
+    </style>
+</resources>
